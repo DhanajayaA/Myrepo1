@@ -26,6 +26,7 @@ import vcNew02Img from '../assets/VC new-02.png'
 import coconutOilImg from '../assets/WhiteCocoOil.png'
 import schoolLable from '../assets/SchoolLable.png'
 import sahanaCardImg from '../assets/Sahana 2.2_1.jpg'
+import bookmark1Img from '../assets/CambrigeBookMark.png'
 
 
 
@@ -335,6 +336,17 @@ export const projects = [
         category: 'Others',
         thumbnail: sahanaCardImg,
         summary: 'Business card design created for pilgrim Service',
+        liveUrl: '',
+        repoUrl: '',
+    },
+
+        {
+        id: 'gd-30',
+        title: 'School book Mark ',
+        group: 'graphic',
+        category: 'Bookmarks',
+        thumbnail: bookmark1Img,
+        summary: 'Bookmark created for a private school',
         liveUrl: '',
         repoUrl: '',
     },
